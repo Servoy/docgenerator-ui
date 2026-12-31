@@ -14,7 +14,7 @@ pipeline {
             genericVariables: [
                 [key: 'ref', value: '$.ref']
             ],
-            token: 'docgenerator',
+            tokenCredentialId: 'gwt-token-docgenerator',
             regexpFilterText: '$ref',
             regexpFilterExpression: "^refs/heads/${env.BRANCH}\$"
         )
